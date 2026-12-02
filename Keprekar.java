@@ -8,7 +8,6 @@ public static boolean esKaprekar(int numero) {
             long izquierda = cuadrado / divisor;
             long derecha = cuadrado % divisor;
             
-
             if (derecha > 0 && izquierda + derecha == numero) {
                 kaprekar = true;
             }
