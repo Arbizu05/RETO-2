@@ -150,3 +150,21 @@ public class ConstantesPOKEMON {
         };
         return cuantos;
     }
+
+    public static String obtenerMensaje(double eficacia) {
+    String mensaje;
+    if (eficacia == EFICACIA_NA) {
+        mensaje = MENSAJES_EFICACIAS[INDICE_NA];
+    } else if (eficacia == EFICACIA_DNE) {
+        mensaje = MENSAJES_EFICACIAS[INDICE_DNE];
+    } else if (eficacia == EFICACIA_NME) {
+        mensaje = MENSAJES_EFICACIAS[INDICE_NME];
+    } else if (eficacia == EFICACIA_NEUTRO) {
+        mensaje = MENSAJES_EFICACIAS[INDICE_NEUTRO];
+    } else if (eficacia == EFICACIA_EME) {
+        mensaje = MENSAJES_EFICACIAS[INDICE_EME];
+    } else {
+        mensaje = MENSAJES_EFICACIAS[INDICE_DE];
+    }
+    return mensaje;
+}
