@@ -122,6 +122,31 @@ public class ConstantesPOKEMON {
                     System.out.println("Vaya... eso no estaba en el menú, ánimo campeón, inténtalo de nuevo ;)");
             }
         };
-
         sc.close();
+    }
+
+    public static void mostrarTipos() {
+        for (int i = 0; i < tiposPokemon.length; i++) {
+            System.out.print((i + 1) + "." + tiposPokemon[i] + " ");
+        }
+        System.out.println();
+    }
+
+    public static int pedirTipo(Scanner sc) {
+        int numero;
+        mostrarTipos();
+        do {
+            System.out.print("Elige un tipo (1-" + tiposPokemon.length + "): ");
+            numero = sc.nextInt();
+        } while (numero < 1 || numero > tiposPokemon.length);
+        return numero - 1;
+    }
+
+    public static int pedirUnoODos(Scanner sc) {
+        int cuantos;
+        do while (cuantos != 1 && cuantos != 2) {
+            System.out.print("El pokemon es de 1 o de 2 tipos? : ");
+            cuantos = sc.nextInt();
+        };
+        return cuantos;
     }
