@@ -46,13 +46,13 @@ public class ConstantesPOKEMON {
     public static int INDICE_DNE=5;
      
     /*Eficiacias*/
-    public static double EFICACIA_DE=4; /*DOBLEMENTE EFICAZ*/
-    public static double EFICACIA_EME=2; /*ES MUY EFICAZ*/
-    public static double EFICACIA_NEUTRO=1;
-    public static double EFICACIA_NME=0.5; /*NO ES MUY EFICAZ*/
-    public static double EFICACIA_DNE=0.25; /*DOBLEMENTE NO ES EFICAZ*/
-    public static double EFICACIA_NA=0;  /*NO AFECTA*/
-     
+    public static double EFICACIA_DE=4;          // DOBLEMENTE EFICAZ
+    public static double EFICACIA_EME=2;        //  ES MUY EFICAZ
+    public static double EFICACIA_NEUTRO=1;    //   ES NEUTRO
+    public static double EFICACIA_NME=0.5;    //    ES MUY EFICAZ
+    public static double EFICACIA_DNE=0.25;  //     DOBLEMENTE NO ES EFICAZ
+    public static double EFICACIA_NA=0;     //      NO AFECTA
+
     /*
         FILAS = Pokemon atacante
         COLUMNAS = Pokemon que recibe el ataque
@@ -92,14 +92,14 @@ public class ConstantesPOKEMON {
         Scanner sc = new Scanner(System.in);
         int opcion;
 
-        do {
+        do while (opcion != 0){
             System.out.println("a \n===== TABLA DE TIPOS POKEMON =====");
             System.out.println("1. Mostrar debilidades");
             System.out.println("2. Mostrar los tipos a los que un tipo es muy eficaz");
             System.out.println("3. Mostrar el daño de un tipo contra todos los tipos");
             System.out.println("4. Mostrar la información de un ataque contra un oponente");
             System.out.println("0. Salir");
-            System.out.print("Elija una opcion: ");
+            System.out.print("Elija una opción: ");
             opcion = sc.nextInt();
 
             switch (opcion) {
@@ -119,9 +119,9 @@ public class ConstantesPOKEMON {
                     System.out.println("Gracias por jugar, HASTA LUEGO!");
                     break;
                 default:
-                    System.out.println("Opcion no valida");
+                    System.out.println("Vaya... eso no estaba en el menú, ánimo campeón, inténtalo de nuevo ;)");
             }
-        } while (opcion != 0);
-	}
+        };
+
         sc.close();
     }
