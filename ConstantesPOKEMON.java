@@ -93,7 +93,6 @@ public class ConstantesPOKEMON {
         int opcion;
 
         do {
-            System.out.println();
             System.out.println("a \n===== TABLA DE TIPOS POKEMON =====");
             System.out.println("1. Mostrar debilidades");
             System.out.println("2. Mostrar los tipos a los que un tipo es muy eficaz");
@@ -123,7 +122,6 @@ public class ConstantesPOKEMON {
                     System.out.println("Opcion no valida");
             }
         } while (opcion != 0);
-}
-
+	}
         sc.close();
     }
