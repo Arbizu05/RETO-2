@@ -4,34 +4,12 @@ public class ConstantesPOKEMON {
      
     /*Tipos actuales de pokemon*/
     public static String[] tiposPokemon = {
-		"ACERO", 
-		"AGUA", 
-		"BICHO",
-		"DRAGÓN",
-		"ELÉCTRICO",
-		"FANTASMA",
-		"FUEGO",
-		"HADA",
-		"HIELO",
-		"LUCHA",
-		"NORMAL",
-		"PLANTA",
-		"PSÍQUICO",
-		"ROCA",
-		"SINIESTRO",
-		"TIERRA",
-		"VENENO",
-		"VOLADOR"
+		"ACERO", "AGUA", "BICHO", "DRAGÓN", "ELÉCTRICO", "FANTASMA", "FUEGO", "HADA", "HIELO", "LUCHA", "NORMAL", "PLANTA", "PSÍQUICO", "ROCA", "SINIESTRO", "TIERRA", "VENENO", "VOLADOR"
 	};
      
     /*Mensaje segun la eficacia*/
     public static String[] MENSAJES_EFICACIAS = {
-		"NO ES MUY EFICAZ", 
-		"NEUTRO", 
-		"ES MUY EFICAZ", 
-		"NO AFECTA",
-		"DOBLEMENTE EFICAZ", 
-		"DOBLEMENTE NO MUY EFICAZ"
+		"NO ES MUY EFICAZ", "NEUTRO", "ES MUY EFICAZ", "NO AFECTA", "DOBLEMENTE EFICAZ", "DOBLEMENTE NO MUY EFICAZ"
 	};
   
     /*INDICES de los mensaje anteriores
