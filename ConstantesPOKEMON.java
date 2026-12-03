@@ -93,7 +93,7 @@ public class ConstantesPOKEMON {
         int opcion;
 
         do while (opcion != 0){
-            System.out.println("a \n===== TABLA DE TIPOS POKEMON =====");
+            System.out.println("\n\n\n===== TABLA DE TIPOS POKEMON =====");
             System.out.println("1. Mostrar debilidades");
             System.out.println("2. Mostrar los tipos a los que un tipo es muy eficaz");
             System.out.println("3. Mostrar el daño de un tipo contra todos los tipos");
@@ -168,3 +168,68 @@ public class ConstantesPOKEMON {
         }
         return mensaje;
     }
+
+    
+    public static void mostrarDebilidades(Scanner sc) {
+        int cuantos = pedirUnoODos(sc);
+        int tipo1 = pedirTipo(sc);
+        int tipo2 = -1;
+        if (cuantos == 2) {
+            tipo2 = pedirTipo(sc);
+        }
+
+        System.out.println("Debilidades:");
+        for (int atacante = 0; atacante < tiposPokemon.length; atacante++) {
+            double multiplicador = efectividadesPokemon[atacante][tipo1];
+            if (cuantos == 2) {
+                multiplicador = multiplicador * efectividadesPokemon[atacante][tipo2];
+            }
+
+            if (multiplicador > EFICACIA_NEUTRO) {
+                if (cuantos == 1) {
+                    System.out.println("- " + tiposPokemon[atacante]);
+                } else {
+                    System.out.println("- " + tiposPokemon[atacante] + " : x" + (int) multiplicador);
+                }
+            }
+        }
+    }
+
+    public static void mostrarTiposEficaces(Scanner sc) {
+        int atacante = pedirTipo(sc);
+
+        System.out.println(tiposPokemon[atacante] + " es muy eficaz contra:");
+        for (int oponente = 0; oponente < tiposPokemon.length; oponente++) {
+            if (efectividadesPokemon[atacante][oponente] == EFICACIA_EME) {
+                System.out.println("- " + tiposPokemon[oponente]);
+            }
+        }
+    }
+
+    public static void mostrarDanoContraTodos(Scanner sc) {
+        int atacante = pedirTipo(sc);
+
+        System.out.println("Dano de " + tiposPokemon[atacante] + ":");
+        for (int oponente = 0; oponente < tiposPokemon.length; oponente++) {
+            double eficacia = efectividadesPokemon[atacante][oponente];
+            System.out.println("- " + tiposPokemon[oponente] + " : " + obtenerMensaje(eficacia));
+        }
+    }
+
+    public static void mostrarInformacionTipo(Scanner sc) {
+        System.out.println("Tipo del ATACANTE:");
+        int atacante = pedirTipo(sc);
+
+        System.out.println("El OPONENTE:");
+        int cuantos = pedirUnoODos(sc);
+        int oponente1 = pedirTipo(sc);
+
+        double eficacia = efectividadesPokemon[atacante][oponente1];
+        if (cuantos == 2) {
+            int oponente2 = pedirTipo(sc);
+            eficacia = eficacia * efectividadesPokemon[atacante][oponente2];
+        }
+
+        System.out.println(obtenerMensaje(eficacia));
+    }
+}
