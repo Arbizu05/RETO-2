@@ -127,7 +127,7 @@ public class ConstantesPOKEMON {
 
     public static void mostrarTipos() {
         for (int i = 0; i < tiposPokemon.length; i++) {
-            System.out.print((i + 1) + "." + tiposPokemon[i] + " ");
+            System.out.print((i + 1) + "." + tiposPokemon[i] + "\n");
         }
         System.out.println();
     }
