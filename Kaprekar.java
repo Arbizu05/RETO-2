@@ -14,16 +14,17 @@ public static boolean esKaprekar(int numero) {
         }
         return kaprekar;
     }
+        
   public static void main(String[] args) {
-        Scanner teclado = new Scanner(System.in);
-        int numero = teclado.nextInt();
+        Scanner sc = new Scanner(System.in);
+        int numero = sc.nextInt();
         while (numero != 0) {
             if (esKaprekar(numero)) {
                 System.out.println("SI");
             } else {
                 System.out.println("NO");
             }
-            numero = teclado.nextInt();
+            numero = sc.nextInt();
         }
     }
 }
